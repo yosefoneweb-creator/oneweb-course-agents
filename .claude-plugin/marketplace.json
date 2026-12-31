@@ -1,0 +1,13 @@
+{
+  "name": "oneweb-course-agents",
+  "description": "הסוכנים של הקורס 'השיווק בידיים שלך', סוכן אחד בכל שבוע",
+  "owner": { "name": "יוסף רונן" },
+  "plugins": [
+    {
+      "name": "oneweb-course-agents",
+      "displayName": "הסוכנים של השיווק בידיים שלך",
+      "source": "./plugins/oneweb-course-agents",
+      "description": "כל הסוכנים של הקורס במקום אחד. מוסיפים פעם אחת, ובכל שבוע מצטרף סוכן"
+    }
+  ]
+}
